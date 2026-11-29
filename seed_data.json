@@ -1,0 +1,231 @@
+{
+  "system": {
+    "project": "ApexCare Health Systems - Enterprise Healthcare Operations & Patient Consultation Platform",
+    "course": "24SDCS03R - SOA Programming and Microservices",
+    "problemStatement": "PS026",
+    "version": "1.0.0",
+    "generatedAt": "2026-09-23T11:30:00Z"
+  },
+  "users": [
+    {
+      "id": 1,
+      "username": "admin@apexcare.com",
+      "passwordHash": "$2a$10$wT8fH7eZtQxQx8bF8z8k9uF1b8J8pY9z0k9uF1b8J8pY9z0k9uF1b",
+      "plainPassword": "AdminPassword123!",
+      "fullName": "ApexCare System Administrator",
+      "role": "ROLE_ADMIN",
+      "department": "IT Operations & Governance"
+    },
+    {
+      "id": 2,
+      "username": "dr.smith@apexcare.com",
+      "passwordHash": "$2a$10$1yK9vT8fH7eZtQxQx8bF8z8k9uF1b8J8pY9z0k9uF1b8J8pY9z0k9u",
+      "plainPassword": "DoctorSecret456!",
+      "fullName": "Dr. Sarah Smith, MD",
+      "role": "ROLE_DOCTOR",
+      "department": "Cardiology"
+    },
+    {
+      "id": 3,
+      "username": "dr.chen@apexcare.com",
+      "passwordHash": "$2a$10$2yK9vT8fH7eZtQxQx8bF8z8k9uF1b8J8pY9z0k9uF1b8J8pY9z0k9u",
+      "plainPassword": "DoctorSecret789!",
+      "fullName": "Dr. Marcus Chen, DO",
+      "role": "ROLE_DOCTOR",
+      "department": "Neurology"
+    },
+    {
+      "id": 4,
+      "username": "alice.johnson@example.com",
+      "passwordHash": "$2a$10$3yK9vT8fH7eZtQxQx8bF8z8k9uF1b8J8pY9z0k9uF1b8J8pY9z0k9u",
+      "plainPassword": "PatientPass123!",
+      "fullName": "Alice Johnson",
+      "role": "ROLE_PATIENT",
+      "department": "Outpatient"
+    },
+    {
+      "id": 5,
+      "username": "billing.clerk@apexcare.com",
+      "passwordHash": "$2a$10$4yK9vT8fH7eZtQxQx8bF8z8k9uF1b8J8pY9z0k9uF1b8J8pY9z0k9u",
+      "plainPassword": "BillingClerk999!",
+      "fullName": "Robert Green",
+      "role": "ROLE_BILLING",
+      "department": "Patient Financial Services"
+    }
+  ],
+  "doctors": [
+    {
+      "doctorId": "DOC-CARD-001",
+      "userId": 2,
+      "name": "Dr. Sarah Smith",
+      "specialization": "Interventional Cardiology",
+      "experienceYears": 14,
+      "consultationFee": 150.00,
+      "consultationDurationMinutes": 30,
+      "workingHours": {
+        "days": ["MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY"],
+        "startTime": "09:00:00",
+        "endTime": "17:00:00",
+        "breakStartTime": "13:00:00",
+        "breakEndTime": "14:00:00"
+      },
+      "roomNumber": "B-302",
+      "contactEmail": "dr.smith@apexcare.com",
+      "contactPhone": "+1-555-019-2831"
+    },
+    {
+      "doctorId": "DOC-NEUR-002",
+      "userId": 3,
+      "name": "Dr. Marcus Chen",
+      "specialization": "Pediatric Neurology",
+      "experienceYears": 9,
+      "consultationFee": 180.00,
+      "consultationDurationMinutes": 45,
+      "workingHours": {
+        "days": ["MONDAY", "WEDNESDAY", "FRIDAY"],
+        "startTime": "10:00:00",
+        "endTime": "18:00:00",
+        "breakStartTime": "13:30:00",
+        "breakEndTime": "14:30:00"
+      },
+      "roomNumber": "C-108",
+      "contactEmail": "dr.chen@apexcare.com",
+      "contactPhone": "+1-555-019-4822"
+    }
+  ],
+  "patients": [
+    {
+      "patientId": "PAT-2026-001",
+      "userId": 4,
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "dateOfBirth": "1991-06-14",
+      "gender": "FEMALE",
+      "bloodGroup": "O_POSITIVE",
+      "phone": "+1-555-014-9921",
+      "email": "alice.johnson@example.com",
+      "residentialAddress": "742 Evergreen Terrace, Springfield, OR 97477",
+      "emergencyContact": {
+        "name": "David Johnson",
+        "relationship": "Spouse",
+        "phone": "+1-555-014-9922"
+      },
+      "allergies": ["Penicillin", "Sulfa drugs"],
+      "preExistingConditions": ["Mild Asthma", "Hypertension"],
+      "insuranceProvider": "BlueCross Shield Health",
+      "insurancePolicyNumber": "BCS-99281-2026",
+      "insuranceCoveragePercent": 80.0,
+      "status": "ACTIVE",
+      "registeredDate": "2026-01-15T09:30:00Z"
+    },
+    {
+      "patientId": "PAT-2026-002",
+      "userId": 6,
+      "firstName": "Michael",
+      "lastName": "Ramirez",
+      "dateOfBirth": "1984-11-23",
+      "gender": "MALE",
+      "bloodGroup": "A_NEGATIVE",
+      "phone": "+1-555-017-3341",
+      "email": "michael.ramirez@example.com",
+      "residentialAddress": "1204 Pine View Way, Springfield, OR 97477",
+      "emergencyContact": {
+        "name": "Elena Ramirez",
+        "relationship": "Sister",
+        "phone": "+1-555-017-3342"
+      },
+      "allergies": ["Latex"],
+      "preExistingConditions": ["Type 2 Diabetes"],
+      "insuranceProvider": "Aetna Core Plus",
+      "insurancePolicyNumber": "AET-55412-2026",
+      "insuranceCoveragePercent": 75.0,
+      "status": "ACTIVE",
+      "registeredDate": "2026-02-10T14:15:00Z"
+    }
+  ],
+  "appointments": [
+    {
+      "appointmentId": "APT-2026-00101",
+      "patientId": "PAT-2026-001",
+      "doctorId": "DOC-CARD-001",
+      "appointmentDate": "2026-09-24",
+      "startTime": "10:00:00",
+      "endTime": "10:30:00",
+      "status": "CONFIRMED",
+      "reasonForVisit": "Quarterly cardiology follow-up and ECG evaluation",
+      "notes": "Patient reports intermittent palpitations when exercising.",
+      "consultationType": "IN_PERSON",
+      "bookedAt": "2026-09-20T08:45:00Z",
+      "billingTriggered": false
+    },
+    {
+      "appointmentId": "APT-2026-00102",
+      "patientId": "PAT-2026-002",
+      "doctorId": "DOC-CARD-001",
+      "appointmentDate": "2026-09-24",
+      "startTime": "10:30:00",
+      "endTime": "11:00:00",
+      "status": "CONFIRMED",
+      "reasonForVisit": "Pre-surgical cardiac clearance",
+      "notes": "Non-overlapping consecutive slot allocated as per scheduling algorithm.",
+      "consultationType": "IN_PERSON",
+      "bookedAt": "2026-09-21T11:15:00Z",
+      "billingTriggered": false
+    },
+    {
+      "appointmentId": "APT-2026-00095",
+      "patientId": "PAT-2026-001",
+      "doctorId": "DOC-NEUR-002",
+      "appointmentDate": "2026-09-18",
+      "startTime": "11:00:00",
+      "endTime": "11:45:00",
+      "status": "COMPLETED",
+      "reasonForVisit": "Severe migraine consult with visual aura",
+      "notes": "Prescribed preventive therapy; advised MRI scan.",
+      "consultationType": "IN_PERSON",
+      "bookedAt": "2026-09-14T09:00:00Z",
+      "billingTriggered": true,
+      "billingInvoiceId": "INV-2026-00045"
+    }
+  ],
+  "billings": [
+    {
+      "invoiceId": "INV-2026-00045",
+      "appointmentId": "APT-2026-00095",
+      "patientId": "PAT-2026-001",
+      "doctorId": "DOC-NEUR-002",
+      "invoiceDate": "2026-09-18T12:00:00Z",
+      "dueDate": "2026-10-18T23:59:59Z",
+      "lineItems": [
+        {
+          "itemDescription": "Specialist Consultation - Pediatric & Adult Neurology",
+          "unitPrice": 180.00,
+          "quantity": 1,
+          "total": 180.00
+        },
+        {
+          "itemDescription": "Clinical Neurological Diagnostic Assessment",
+          "unitPrice": 50.00,
+          "quantity": 1,
+          "total": 50.00
+        },
+        {
+          "itemDescription": "Digital EMR Archival & Administrative Processing",
+          "unitPrice": 10.00,
+          "quantity": 1,
+          "total": 10.00
+        }
+      ],
+      "grossAmount": 240.00,
+      "taxAmount": 12.00,
+      "insuranceProvider": "BlueCross Shield Health",
+      "insuranceCoveragePercent": 80.0,
+      "insuranceCoveredAmount": 192.00,
+      "patientPayableAmount": 60.00,
+      "paymentStatus": "PAID",
+      "paymentMethod": "CREDIT_CARD",
+      "transactionReference": "TXN-99812-BCS",
+      "paidAt": "2026-09-18T12:15:22Z"
+    }
+  ]
+}
